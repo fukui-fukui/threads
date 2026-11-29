@@ -3150,6 +3150,21 @@ def 店の事実がある(text: str) -> bool:
 _一覧ページ = re.compile(r"/(?:spotlist|spot-list|list|lists|category|categories|tag|tags|archives?|ranking|search|page/\d+)/?$", re.I)
 
 
+_グルメサイト = ("tabelog.com", "hotpepper.jp", "hitosara.com", "retty.me")
+
+
+def グルメサイトの出典(urls) -> str | None:
+    """出典元に、使わない決まりのグルメサイト（食べログ・ホットペッパー・ヒトサラ・Retty）が入っていれば、そのドメイン。
+    （2026-11-29 運用部・福井：11/30 19:00 の出典が食べログだった）"""
+    from urllib.parse import urlparse
+    for u in urls or []:
+        h = (urlparse(u).hostname or "").lower()
+        for d in _グルメサイト:
+            if h == d or h.endswith("." + d):
+                return d
+    return None
+
+
 def 一覧ページか(url: str) -> bool:
     """出典が、店や催しを何件も並べた一覧ページ（または サイトのトップ）か。"""
     from urllib.parse import urlparse
@@ -3323,6 +3338,9 @@ def 予備で埋める(target_date, 空き: list[int], 記: dict, 今日の出�
             continue
         urls = source_urls(x.get("text", ""), x.get("thread") or [])
         _全文 = "\n".join([x.get("text", ""), *(x.get("thread") or [])])
+        if (_グ := グルメサイトの出典(urls)):
+            print(f"::warning::予備の文は出典が {_グ} なので使いません（食べログ・ホットペッパー・ヒトサラ・Retty は使わない）：{x['text'].splitlines()[0][:40]}")
+            continue
         if urls and all("instagram.com" in u for u in urls) and not 店の事実がある(_全文):
             # 出典が Instagram だけで、営業時間・住所などの事実が無いお店の文は予備から入れない（2026-11-05 運用部・石川：SOU・杏仁豆腐TOKYO）
             print(f"::warning::予備の文は出典が Instagram だけで中身の事実が無いので使いません：{x['text'].splitlines()[0][:40]}")
@@ -3947,6 +3965,8 @@ def main() -> None:
             _urls = source_urls(text, thread)
             if _urls and all("instagram.com" in u for u in _urls) and not 店の事実がある("\n".join([text, *thread])):
                 落とす(f"{hour}:00 は出典が Instagram だけで、営業時間・住所などの事実がありません（2026-11-06 運用部・石川）。")
+            if (_グ := グルメサイトの出典(_urls)):
+                落とす(f"{hour}:00 は出典が {_グ} です。食べログ・ホットペッパー・ヒトサラ・Retty は出典に使いません（2026-11-29 運用部・福井）。")
 
             # 「案内されています」「募集しています」だけで、会期・日時が文にも返信にも無い催しの紹介は入れない（予備で埋める。2026-11-25 運用部・福井：星空写真展・旧木下家住宅）
             if hour not in 問いの時たち and 日時の無い催しか(text, thread):
