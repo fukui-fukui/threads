@@ -3471,6 +3471,22 @@ def 日時の無い催しか(text: str, thread: list[str]) -> bool:
     return not _催しの日時.search(文)
 
 
+def 中身の無いよさそうか(text: str, thread: list[str]) -> bool:
+    """お店の紹介が「店名＋場所」「〜を出す店です」と「〜によさそうです」だけで、本文に出典の中身（料理・営業時間など）が1つも無いか。
+    （2026-11-29 運用部・福井：11/30 19:00「手打蕎麦処 近藤」。止めた枠はまとめか予備で埋める）
+    催し（日付のあるもの）・まとめ（①②）・「」の名前の無い文は見ない。返信に営業時間・住所などの事実があれば通す。"""
+    if "よさそう" not in (text or ""):
+        return False
+    if re.search(r"[①②③]", text) or _催しの日時.search(text) or "「" not in text:
+        return False
+    文たち = [x.strip() for x in re.split(r"(?<=[。！？\n])", text) if x.strip()]
+    札 = 文たち[-1] if 文たち and "。" not in 文たち[-1] and len(文たち[-1]) <= 12 else None
+    本文 = [x for x in 文たち[1:] if x != 札 and "よさそう" not in x
+            and not re.fullmatch(r"[^。、]{0,8}(?:を出す|の)?(?:お店|店)です。", x)]
+    返信 = re.sub(r"https?://\S+", "", "\n".join(thread or []))
+    return not 本文 and not 店の事実がある(返信)
+
+
 def 落とす(わけ: str):
     raise 枠を落とす(わけ)
 
@@ -3978,6 +3994,8 @@ def main() -> None:
             _urls = source_urls(text, thread)
             if _urls and all("instagram.com" in u for u in _urls) and not 店の事実がある("\n".join([text, *thread])):
                 落とす(f"{hour}:00 は出典が Instagram だけで、営業時間・住所などの事実がありません（2026-11-06 運用部・石川）。")
+            if 中身の無いよさそうか(text, thread):
+                落とす(f"{hour}:00 はお店の紹介に出典の中身（料理・営業時間など）が無く、「〜によさそう」だけです（2026-11-29 運用部・福井）。")
             if (_グ := グルメサイトの出典(_urls)):
                 落とす(f"{hour}:00 は出典が {_グ} です。食べログ・ホットペッパー・ヒトサラ・Retty は出典に使いません（2026-11-29 運用部・福井）。")
 
