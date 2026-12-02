@@ -1,127 +1,28 @@
 {
   "リポジトリ": "fukui-fukui/threads",
-  "作成時刻": "2026-12-01 20:01 JST",
-  "今日": "2026-12-01",
-  "状態": "ok",
+  "作成時刻": "2026-12-02 18:16 JST",
+  "今日": "2026-12-02",
+  "状態": "要確認",
   "明日のキュー": {
-    "対象日": "2026-12-02",
-    "本数": 10,
+    "対象日": "2026-12-03",
+    "本数": 1,
     "予定本数": 10,
-    "足りない": 0,
+    "足りない": 9,
     "時刻": [
-      "06:00",
-      "08:00",
-      "10:00",
-      "12:00",
-      "14:00",
-      "15:00",
-      "17:00",
-      "21:00",
-      "22:00",
-      "23:00"
+      "12:30"
     ],
     "同じ時刻が2本以上": [],
     "読めない行": [],
     "投稿": [
       {
-        "id": "p-2026120106-dnid",
-        "時刻": "06:00",
-        "1行目": "坂井市のエンゼルランドふくいで、「ふくい星空写真展2026」が案内されています。",
-        "文字数": 71,
-        "本文にリンク": false,
-        "続きにリンク": true,
-        "出典元あり": true,
-        "PRあり": false
-      },
-      {
-        "id": "p-2026120108-zwnu",
-        "時刻": "08:00",
-        "1行目": "坂井市春江町の「ゆりの里公園」では、休園日の火曜を除いて毎日、日没から21時まで",
-        "文字数": 124,
-        "本文にリンク": false,
-        "続きにリンク": true,
-        "出典元あり": true,
-        "PRあり": false
-      },
-      {
-        "id": "p-2026120110-dur0",
-        "時刻": "10:00",
-        "1行目": "越前市の「紫式部と国府資料館 紫ゆかりの館」で、イルミネーション「紫の君へ 千年",
-        "文字数": 117,
-        "本文にリンク": false,
-        "続きにリンク": true,
-        "出典元あり": true,
-        "PRあり": false
-      },
-      {
-        "id": "p-2026120112-ktev",
-        "時刻": "12:00",
-        "1行目": "坂井市坂井町上新庄に、全天候型の屋内遊び場「さかいキッズパーク」があります。",
-        "文字数": 84,
-        "本文にリンク": false,
-        "続きにリンク": true,
-        "出典元あり": true,
-        "PRあり": false
-      },
-      {
-        "id": "p-2026120114-4rfb",
-        "時刻": "14:00",
-        "1行目": "県外の人に、福井の言い回しを聞き返されたことはありますか？",
-        "文字数": 105,
-        "本文にリンク": false,
-        "続きにリンク": false,
-        "出典元あり": false,
-        "PRあり": false
-      },
-      {
-        "id": "p-2026120215-37sh",
-        "時刻": "15:00",
-        "1行目": "小浜市に泊まるなら、サウナのある宿で選びたい。",
-        "文字数": 183,
-        "本文にリンク": true,
-        "続きにリンク": false,
-        "出典元あり": false,
-        "PRあり": true
-      },
-      {
-        "id": "p-2026120117-8rcz",
-        "時刻": "17:00",
-        "1行目": "おおい町成海のSEE SEA PARK WEST内に、「CAFE Felice〜",
-        "文字数": 91,
-        "本文にリンク": false,
-        "続きにリンク": true,
-        "出典元あり": true,
-        "PRあり": false
-      },
-      {
-        "id": "p-2026120121-eo78",
-        "時刻": "21:00",
-        "1行目": "県外の人に話して驚かれた、福井の「冬の天気」との付き合い方。",
-        "文字数": 90,
-        "本文にリンク": false,
-        "続きにリンク": false,
-        "出典元あり": false,
-        "PRあり": false
-      },
-      {
-        "id": "p-2026120122-812z",
-        "時刻": "22:00",
-        "1行目": "夜に、おかずをもう一品増やしたい。でも、福井の海のものをどう選べばいいのか分から",
-        "文字数": 231,
+        "id": "p-2026120312-uketsuke",
+        "時刻": "12:30",
+        "1行目": "福井で開かれるイベントを、「ふくいおでかけ」に載せませんか。",
+        "文字数": 162,
         "本文にリンク": false,
         "続きにリンク": true,
         "出典元あり": false,
         "PRあり": true
-      },
-      {
-        "id": "p-2026120123-65m9",
-        "時刻": "23:00",
-        "1行目": "12月2日（水）から6日（日）まで、鯖江市のまなべの館 1階 展示ホール1で、令",
-        "文字数": 97,
-        "本文にリンク": false,
-        "続きにリンク": true,
-        "出典元あり": true,
-        "PRあり": false
       }
     ]
   },
@@ -131,14 +32,14 @@
       "ファイル": "access.yml",
       "有効": true,
       "最後の実行": {
-        "時刻": "2026-12-01 07:40 JST",
+        "時刻": "2026-12-02 07:40 JST",
         "結果": "success",
         "きっかけ": "repository_dispatch",
-        "URL": "https://github.com/fukui-fukui/threads/actions/runs/46529404934"
+        "URL": "https://github.com/fukui-fukui/threads/actions/runs/46762191733"
       },
-      "最後の成功": "2026-12-01 07:40 JST",
+      "最後の成功": "2026-12-02 07:40 JST",
       "今日走ったか": true,
-      "24時間の実行": 1,
+      "24時間の実行": 2,
       "24時間の失敗": 0,
       "判定": "成功"
     },
@@ -147,12 +48,12 @@
       "ファイル": "affiliate-check.yml",
       "有効": true,
       "最後の実行": {
-        "時刻": "2026-12-01 08:35 JST",
+        "時刻": "2026-12-02 17:10 JST",
         "結果": "success",
         "きっかけ": "schedule",
-        "URL": "https://github.com/fukui-fukui/threads/actions/runs/46537996693"
+        "URL": "https://github.com/fukui-fukui/threads/actions/runs/46838946959"
       },
-      "最後の成功": "2026-12-01 08:35 JST",
+      "最後の成功": "2026-12-02 17:10 JST",
       "今日走ったか": true,
       "24時間の実行": 1,
       "24時間の失敗": 0,
@@ -179,25 +80,20 @@
       "ファイル": "balance-check.yml",
       "有効": true,
       "最後の実行": {
-        "時刻": "2026-12-01 08:36 JST",
-        "結果": "failure",
+        "時刻": "2026-12-02 17:11 JST",
+        "結果": "success",
         "きっかけ": "schedule",
-        "URL": "https://github.com/fukui-fukui/threads/actions/runs/46538126099"
+        "URL": "https://github.com/fukui-fukui/threads/actions/runs/46839072830"
       },
-      "最後の成功": "2026-11-26 05:05 JST",
+      "最後の成功": "2026-12-02 17:11 JST",
       "今日走ったか": true,
       "24時間の実行": 1,
-      "24時間の失敗": 1,
+      "24時間の失敗": 0,
       "最後の失敗": {
         "時刻": "2026-12-01 08:36 JST",
-        "URL": "https://github.com/fukui-fukui/threads/actions/runs/46538126099",
-        "理由": [
-          "check: Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-node@v4. For more information see: https://github.blog/c",
-          "check: Process completed with exit code 1.",
-          "check: 🔴 fukui-fukui/threads: API が 400 を返しました"
-        ]
+        "URL": "https://github.com/fukui-fukui/threads/actions/runs/46538126099"
       },
-      "判定": "失敗"
+      "判定": "成功"
     },
     {
       "名前": "予算の見張り",
@@ -210,8 +106,8 @@
         "URL": "https://github.com/fukui-fukui/threads/actions/runs/46564340299"
       },
       "最後の成功": "2026-12-01 11:52 JST",
-      "今日走ったか": true,
-      "24時間の実行": 1,
+      "今日走ったか": false,
+      "24時間の実行": 0,
       "24時間の失敗": 0,
       "判定": "成功"
     },
@@ -245,12 +141,12 @@
       "ファイル": "health-snapshot.yml",
       "有効": true,
       "最後の実行": {
-        "時刻": "2026-12-01 20:01 JST",
+        "時刻": "2026-12-02 18:16 JST",
         "結果": "in_progress",
-        "きっかけ": "workflow_run",
-        "URL": "https://github.com/fukui-fukui/threads/actions/runs/46632440646"
+        "きっかけ": "schedule",
+        "URL": "https://github.com/fukui-fukui/threads/actions/runs/46849363513"
       },
-      "最後の成功": "2026-12-01 09:13 JST",
+      "最後の成功": "2026-12-01 20:01 JST",
       "今日走ったか": true,
       "24時間の実行": 2,
       "24時間の失敗": 0,
@@ -293,12 +189,12 @@
       "ファイル": "neta-collect.yml",
       "有効": true,
       "最後の実行": {
-        "時刻": "2026-12-01 07:00 JST",
+        "時刻": "2026-12-02 07:00 JST",
         "結果": "success",
         "きっかけ": "repository_dispatch",
-        "URL": "https://github.com/fukui-fukui/threads/actions/runs/46522656102"
+        "URL": "https://github.com/fukui-fukui/threads/actions/runs/46755135586"
       },
-      "最後の成功": "2026-12-01 07:00 JST",
+      "最後の成功": "2026-12-02 07:00 JST",
       "今日走ったか": true,
       "24時間の実行": 1,
       "24時間の失敗": 0,
@@ -319,8 +215,8 @@
         "URL": "https://github.com/fukui-fukui/threads/actions/runs/46585017918"
       },
       "最後の成功": "2026-12-01 14:43 JST",
-      "今日走ったか": true,
-      "24時間の実行": 1,
+      "今日走ったか": false,
+      "24時間の実行": 0,
       "24時間の失敗": 0,
       "判定": "成功"
     },
@@ -401,14 +297,14 @@
       "ファイル": "status-numbers.yml",
       "有効": true,
       "最後の実行": {
-        "時刻": "2026-12-01 07:50 JST",
+        "時刻": "2026-12-02 07:50 JST",
         "結果": "success",
         "きっかけ": "repository_dispatch",
-        "URL": "https://github.com/fukui-fukui/threads/actions/runs/46531012889"
+        "URL": "https://github.com/fukui-fukui/threads/actions/runs/46763900296"
       },
-      "最後の成功": "2026-12-01 07:50 JST",
+      "最後の成功": "2026-12-02 07:50 JST",
       "今日走ったか": true,
-      "24時間の実行": 1,
+      "24時間の実行": 2,
       "24時間の失敗": 0,
       "最後の失敗": {
         "時刻": "2026-10-17 04:23 JST",
@@ -421,14 +317,14 @@
       "ファイル": "test.yml",
       "有効": true,
       "最後の実行": {
-        "時刻": "2026-11-30 20:45 JST",
+        "時刻": "2026-12-01 20:50 JST",
         "結果": "success",
         "きっかけ": "push",
-        "URL": "https://github.com/fukui-fukui/threads/actions/runs/46412235756"
+        "URL": "https://github.com/fukui-fukui/threads/actions/runs/46640235615"
       },
-      "最後の成功": "2026-11-30 20:45 JST",
+      "最後の成功": "2026-12-01 20:50 JST",
       "今日走ったか": false,
-      "24時間の実行": 1,
+      "24時間の実行": 3,
       "24時間の失敗": 0,
       "最後の失敗": {
         "時刻": "2026-11-25 20:50 JST",
@@ -463,7 +359,7 @@
         "URL": "https://github.com/fukui-fukui/threads/actions/runs/46632253180"
       },
       "最後の成功": "2026-12-01 20:00 JST",
-      "今日走ったか": true,
+      "今日走ったか": false,
       "24時間の実行": 1,
       "24時間の失敗": 0,
       "最後の失敗": {
@@ -477,12 +373,12 @@
       "ファイル": "threads-post.yml",
       "有効": true,
       "最後の実行": {
-        "時刻": "2026-12-01 20:00 JST",
+        "時刻": "2026-12-02 18:10 JST",
         "結果": "success",
         "きっかけ": "repository_dispatch",
-        "URL": "https://github.com/fukui-fukui/threads/actions/runs/46632253257"
+        "URL": "https://github.com/fukui-fukui/threads/actions/runs/46848319674"
       },
-      "最後の成功": "2026-12-01 20:00 JST",
+      "最後の成功": "2026-12-02 18:10 JST",
       "今日走ったか": true,
       "24時間の実行": 100,
       "24時間の失敗": 0,
@@ -500,7 +396,7 @@
       },
       "最後の成功": "2026-11-30 21:31 JST",
       "今日走ったか": false,
-      "24時間の実行": 1,
+      "24時間の実行": 0,
       "24時間の失敗": 0,
       "判定": "成功"
     },
@@ -509,12 +405,12 @@
       "ファイル": "threads-review.yml",
       "有効": true,
       "最後の実行": {
-        "時刻": "2026-12-01 19:15 JST",
+        "時刻": "2026-12-02 17:01 JST",
         "結果": "success",
-        "きっかけ": "repository_dispatch",
-        "URL": "https://github.com/fukui-fukui/threads/actions/runs/46624728446"
+        "きっかけ": "schedule",
+        "URL": "https://github.com/fukui-fukui/threads/actions/runs/46837590400"
       },
-      "最後の成功": "2026-12-01 19:15 JST",
+      "最後の成功": "2026-12-02 17:01 JST",
       "今日走ったか": true,
       "24時間の実行": 2,
       "24時間の失敗": 0,
@@ -529,16 +425,19 @@
       "ファイル": "pages-build-deployment",
       "有効": true,
       "最後の実行": {
-        "時刻": "2026-12-01 20:01 JST",
+        "時刻": "2026-12-02 17:02 JST",
         "結果": "success",
         "きっかけ": "dynamic",
-        "URL": "https://github.com/fukui-fukui/threads/actions/runs/46632406967"
+        "URL": "https://github.com/fukui-fukui/threads/actions/runs/46837702009"
       },
-      "最後の成功": "2026-12-01 20:01 JST",
+      "最後の成功": "2026-12-02 17:02 JST",
       "今日走ったか": true,
-      "24時間の実行": 23,
+      "24時間の実行": 26,
       "24時間の失敗": 0,
       "判定": "成功"
     }
+  ],
+  "警告": [
+    "翌日ぶんの作成（threads-compose.yml）が今日まだ走っていません。cron-job.org の起動を確かめてください"
   ]
 }
