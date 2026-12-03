@@ -1,34 +1,38 @@
 {
   "リポジトリ": "fukui-fukui/threads",
-  "作成時刻": "2026-12-02 20:02 JST",
-  "今日": "2026-12-02",
-  "状態": "ok",
+  "作成時刻": "2026-12-03 20:01 JST",
+  "今日": "2026-12-03",
+  "状態": "要確認",
   "明日のキュー": {
-    "対象日": "2026-12-03",
-    "本数": 12,
+    "対象日": "2026-12-04",
+    "本数": 6,
     "予定本数": 10,
-    "足りない": 0,
+    "足りない": 4,
     "時刻": [
       "06:00",
       "08:00",
       "10:00",
       "12:00",
-      "12:30",
-      "14:00",
       "15:00",
-      "17:00",
-      "19:00",
-      "21:00",
-      "22:00",
-      "23:00"
+      "17:00"
     ],
     "同じ時刻が2本以上": [],
     "読めない行": [],
     "投稿": [
       {
-        "id": "p-2026120206-3ddn",
+        "id": "p-2026120306-wsxv",
         "時刻": "06:00",
-        "1行目": "鯖江市が、12月16日（水）開催の家庭型ロボット『LOVOT』のトークイベントを",
+        "1行目": "あわら温泉街に、宝石発掘体験の施設「トレジャーマイニング」があります。",
+        "文字数": 83,
+        "本文にリンク": false,
+        "続きにリンク": true,
+        "出典元あり": true,
+        "PRあり": false
+      },
+      {
+        "id": "p-2026120308-it6k",
+        "時刻": "08:00",
+        "1行目": "越前市今立の工芸宿「SUKU」に、客室棟「SUKU hanare」があります。",
         "文字数": 86,
         "本文にリンク": false,
         "続きにリンク": true,
@@ -36,110 +40,40 @@
         "PRあり": false
       },
       {
-        "id": "p-2026120208-ik18",
-        "時刻": "08:00",
-        "1行目": "大野市の「野」のモニュメントが、冬のあいだ「ホロッサ！」と「荒島の郷」へ移される",
-        "文字数": 109,
-        "本文にリンク": false,
-        "続きにリンク": true,
-        "出典元あり": true,
-        "PRあり": false
-      },
-      {
-        "id": "p-2026120210-l04h",
+        "id": "p-2026120310-c7zb",
         "時刻": "10:00",
-        "1行目": "小浜市の道の駅 若狭おばまが、「まちの駅ライトアップスタート」を案内しています。",
-        "文字数": 104,
+        "1行目": "福井市つくも1丁目の足羽川沿いに、美術家・長坂真護さんの作品を館内に展示するホテ",
+        "文字数": 92,
         "本文にリンク": false,
         "続きにリンク": true,
         "出典元あり": true,
         "PRあり": false
       },
       {
-        "id": "p-2026120212-q0wt",
+        "id": "p-2026120312-b4tc",
         "時刻": "12:00",
-        "1行目": "あわら市市姫の、器と服とカフェの店「our（アワー）」。",
-        "文字数": 144,
+        "1行目": "あわら温泉の「あわら温泉屋台村 湯けむり横丁」に、天ぷら店「天ぷら たかさか」が",
+        "文字数": 81,
         "本文にリンク": false,
         "続きにリンク": true,
         "出典元あり": true,
         "PRあり": false
       },
       {
-        "id": "p-2026120312-uketsuke",
-        "時刻": "12:30",
-        "1行目": "福井で開かれるイベントを、「ふくいおでかけ」に載せませんか。",
-        "文字数": 162,
-        "本文にリンク": false,
-        "続きにリンク": true,
-        "出典元あり": false,
-        "PRあり": true
-      },
-      {
-        "id": "p-2026120214-m9c4",
-        "時刻": "14:00",
-        "1行目": "県外の人に話して驚かれた、福井の「お正月」の過ごし方。",
-        "文字数": 112,
-        "本文にリンク": false,
-        "続きにリンク": false,
-        "出典元あり": false,
-        "PRあり": false
-      },
-      {
-        "id": "p-2026120215-ql20",
+        "id": "p-2026120415-9ohp",
         "時刻": "15:00",
-        "1行目": "12月の週末、家族で出かける先を探している。",
-        "文字数": 137,
+        "1行目": "【福井】露天風呂がある宿4選",
+        "文字数": 114,
         "本文にリンク": false,
         "続きにリンク": true,
-        "出典元あり": true,
+        "出典元あり": false,
         "PRあり": true
       },
       {
-        "id": "p-2026120217-kseg",
+        "id": "p-2026120317-n7g7",
         "時刻": "17:00",
-        "1行目": "越前市吾妻町の老舗料亭「うおとめ」には、お昼に使える「茶寮うおとめ」があります。",
-        "文字数": 75,
-        "本文にリンク": false,
-        "続きにリンク": true,
-        "出典元あり": true,
-        "PRあり": false
-      },
-      {
-        "id": "p-2026120219-154h",
-        "時刻": "19:00",
-        "1行目": "坂井市春江町江留下相田の「季節料理 ちゃんこ 越ノ龍（こしのりゅう）」。",
-        "文字数": 160,
-        "本文にリンク": false,
-        "続きにリンク": true,
-        "出典元あり": true,
-        "PRあり": false
-      },
-      {
-        "id": "p-2026120221-u2ti",
-        "時刻": "21:00",
-        "1行目": "県外の友だちが福井に来て、すぐ覚えた福井の言葉はありますか？",
-        "文字数": 105,
-        "本文にリンク": false,
-        "続きにリンク": false,
-        "出典元あり": false,
-        "PRあり": false
-      },
-      {
-        "id": "p-2026120222-7hry",
-        "時刻": "22:00",
-        "1行目": "白いご飯のお供を、もう一品増やしたい。",
-        "文字数": 195,
-        "本文にリンク": false,
-        "続きにリンク": true,
-        "出典元あり": false,
-        "PRあり": true
-      },
-      {
-        "id": "p-2026120223-glxc",
-        "時刻": "23:00",
-        "1行目": "12月12日（土）、福井市のハーモニーホールふくいで「ケルティック・クリスマス2",
-        "文字数": 133,
+        "1行目": "福井市大手3丁目に、「御宿 野乃福井」があります。",
+        "文字数": 74,
         "本文にリンク": false,
         "続きにリンク": true,
         "出典元あり": true,
@@ -153,12 +87,12 @@
       "ファイル": "access.yml",
       "有効": true,
       "最後の実行": {
-        "時刻": "2026-12-02 07:40 JST",
+        "時刻": "2026-12-03 07:40 JST",
         "結果": "success",
         "きっかけ": "repository_dispatch",
-        "URL": "https://github.com/fukui-fukui/threads/actions/runs/46762191733"
+        "URL": "https://github.com/fukui-fukui/threads/actions/runs/46987317871"
       },
-      "最後の成功": "2026-12-02 07:40 JST",
+      "最後の成功": "2026-12-03 07:40 JST",
       "今日走ったか": true,
       "24時間の実行": 2,
       "24時間の失敗": 0,
@@ -175,8 +109,8 @@
         "URL": "https://github.com/fukui-fukui/threads/actions/runs/46838946959"
       },
       "最後の成功": "2026-12-02 17:10 JST",
-      "今日走ったか": true,
-      "24時間の実行": 1,
+      "今日走ったか": false,
+      "24時間の実行": 0,
       "24時間の失敗": 0,
       "判定": "成功"
     },
@@ -207,8 +141,8 @@
         "URL": "https://github.com/fukui-fukui/threads/actions/runs/46839072830"
       },
       "最後の成功": "2026-12-02 17:11 JST",
-      "今日走ったか": true,
-      "24時間の実行": 1,
+      "今日走ったか": false,
+      "24時間の実行": 0,
       "24時間の失敗": 0,
       "最後の失敗": {
         "時刻": "2026-12-01 08:36 JST",
@@ -221,14 +155,14 @@
       "ファイル": "budget-check.yml",
       "有効": true,
       "最後の実行": {
-        "時刻": "2026-12-01 11:52 JST",
+        "時刻": "2026-12-02 20:04 JST",
         "結果": "success",
         "きっかけ": "schedule",
-        "URL": "https://github.com/fukui-fukui/threads/actions/runs/46564340299"
+        "URL": "https://github.com/fukui-fukui/threads/actions/runs/46867593514"
       },
-      "最後の成功": "2026-12-01 11:52 JST",
+      "最後の成功": "2026-12-02 20:04 JST",
       "今日走ったか": false,
-      "24時間の実行": 0,
+      "24時間の実行": 1,
       "24時間の失敗": 0,
       "判定": "成功"
     },
@@ -262,12 +196,12 @@
       "ファイル": "health-snapshot.yml",
       "有効": true,
       "最後の実行": {
-        "時刻": "2026-12-02 20:02 JST",
+        "時刻": "2026-12-03 20:01 JST",
         "結果": "in_progress",
         "きっかけ": "workflow_run",
-        "URL": "https://github.com/fukui-fukui/threads/actions/runs/46867247726"
+        "URL": "https://github.com/fukui-fukui/threads/actions/runs/47091888888"
       },
-      "最後の成功": "2026-12-02 18:16 JST",
+      "最後の成功": "2026-12-02 20:02 JST",
       "今日走ったか": true,
       "24時間の実行": 2,
       "24時間の失敗": 0,
@@ -310,12 +244,12 @@
       "ファイル": "neta-collect.yml",
       "有効": true,
       "最後の実行": {
-        "時刻": "2026-12-02 07:00 JST",
+        "時刻": "2026-12-03 07:00 JST",
         "結果": "success",
         "きっかけ": "repository_dispatch",
-        "URL": "https://github.com/fukui-fukui/threads/actions/runs/46755135586"
+        "URL": "https://github.com/fukui-fukui/threads/actions/runs/46980468622"
       },
-      "最後の成功": "2026-12-02 07:00 JST",
+      "最後の成功": "2026-12-03 07:00 JST",
       "今日走ったか": true,
       "24時間の実行": 1,
       "24時間の失敗": 0,
@@ -330,14 +264,14 @@
       "ファイル": "odekake.yml",
       "有効": true,
       "最後の実行": {
-        "時刻": "2026-12-01 14:43 JST",
+        "時刻": "2026-12-02 22:03 JST",
         "結果": "success",
         "きっかけ": "schedule",
-        "URL": "https://github.com/fukui-fukui/threads/actions/runs/46585017918"
+        "URL": "https://github.com/fukui-fukui/threads/actions/runs/46887440496"
       },
-      "最後の成功": "2026-12-01 14:43 JST",
+      "最後の成功": "2026-12-02 22:03 JST",
       "今日走ったか": false,
-      "24時間の実行": 0,
+      "24時間の実行": 1,
       "24時間の失敗": 0,
       "判定": "成功"
     },
@@ -418,12 +352,12 @@
       "ファイル": "status-numbers.yml",
       "有効": true,
       "最後の実行": {
-        "時刻": "2026-12-02 07:50 JST",
+        "時刻": "2026-12-03 07:50 JST",
         "結果": "success",
         "きっかけ": "repository_dispatch",
-        "URL": "https://github.com/fukui-fukui/threads/actions/runs/46763900296"
+        "URL": "https://github.com/fukui-fukui/threads/actions/runs/46988954737"
       },
-      "最後の成功": "2026-12-02 07:50 JST",
+      "最後の成功": "2026-12-03 07:50 JST",
       "今日走ったか": true,
       "24時間の実行": 2,
       "24時間の失敗": 0,
@@ -438,14 +372,14 @@
       "ファイル": "test.yml",
       "有効": true,
       "最後の実行": {
-        "時刻": "2026-12-01 20:50 JST",
+        "時刻": "2026-12-03 09:32 JST",
         "結果": "success",
-        "きっかけ": "push",
-        "URL": "https://github.com/fukui-fukui/threads/actions/runs/46640235615"
+        "きっかけ": "pull_request",
+        "URL": "https://github.com/fukui-fukui/threads/actions/runs/47004180509"
       },
-      "最後の成功": "2026-12-01 20:50 JST",
-      "今日走ったか": false,
-      "24時間の実行": 3,
+      "最後の成功": "2026-12-03 09:32 JST",
+      "今日走ったか": true,
+      "24時間の実行": 5,
       "24時間の失敗": 0,
       "最後の失敗": {
         "時刻": "2026-11-25 20:50 JST",
@@ -474,32 +408,37 @@
       "ファイル": "threads-compose.yml",
       "有効": true,
       "最後の実行": {
-        "時刻": "2026-12-02 20:00 JST",
-        "結果": "success",
+        "時刻": "2026-12-03 20:00 JST",
+        "結果": "failure",
         "きっかけ": "repository_dispatch",
-        "URL": "https://github.com/fukui-fukui/threads/actions/runs/46866926454"
+        "URL": "https://github.com/fukui-fukui/threads/actions/runs/47091731303"
       },
       "最後の成功": "2026-12-02 20:00 JST",
       "今日走ったか": true,
       "24時間の実行": 1,
-      "24時間の失敗": 0,
+      "24時間の失敗": 1,
       "最後の失敗": {
-        "時刻": "2026-11-30 20:00 JST",
-        "URL": "https://github.com/fukui-fukui/threads/actions/runs/46405273581"
+        "時刻": "2026-12-03 20:00 JST",
+        "URL": "https://github.com/fukui-fukui/threads/actions/runs/47091731303",
+        "理由": [
+          "compose: Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-python@v5. For more information see: https://github.blog",
+          "compose: 予備が足りず、空いたままの枠: 19:00、23:00",
+          "compose: 17:00 を予備で埋めました：福井市大手3丁目に、「御宿 野乃福井」があります。"
+        ]
       },
-      "判定": "成功"
+      "判定": "失敗"
     },
     {
       "名前": "Threads 予約投稿",
       "ファイル": "threads-post.yml",
       "有効": true,
       "最後の実行": {
-        "時刻": "2026-12-02 20:00 JST",
+        "時刻": "2026-12-03 20:00 JST",
         "結果": "success",
         "きっかけ": "repository_dispatch",
-        "URL": "https://github.com/fukui-fukui/threads/actions/runs/46866927845"
+        "URL": "https://github.com/fukui-fukui/threads/actions/runs/47091726993"
       },
-      "最後の成功": "2026-12-02 20:00 JST",
+      "最後の成功": "2026-12-03 20:00 JST",
       "今日走ったか": true,
       "24時間の実行": 100,
       "24時間の失敗": 0,
@@ -526,19 +465,15 @@
       "ファイル": "threads-review.yml",
       "有効": true,
       "最後の実行": {
-        "時刻": "2026-12-02 19:15 JST",
+        "時刻": "2026-12-03 19:15 JST",
         "結果": "success",
         "きっかけ": "repository_dispatch",
-        "URL": "https://github.com/fukui-fukui/threads/actions/runs/46859281885"
+        "URL": "https://github.com/fukui-fukui/threads/actions/runs/47084212107"
       },
-      "最後の成功": "2026-12-02 19:15 JST",
+      "最後の成功": "2026-12-03 19:15 JST",
       "今日走ったか": true,
-      "24時間の実行": 2,
+      "24時間の実行": 1,
       "24時間の失敗": 0,
-      "最後の失敗": {
-        "時刻": "2026-10-14 02:36 JST",
-        "URL": "https://github.com/fukui-fukui/threads/actions/runs/38440079978"
-      },
       "判定": "成功"
     },
     {
@@ -546,16 +481,19 @@
       "ファイル": "pages-build-deployment",
       "有効": true,
       "最後の実行": {
-        "時刻": "2026-12-02 20:02 JST",
-        "結果": "success",
+        "時刻": "2026-12-03 20:01 JST",
+        "結果": "in_progress",
         "きっかけ": "dynamic",
-        "URL": "https://github.com/fukui-fukui/threads/actions/runs/46867217127"
+        "URL": "https://github.com/fukui-fukui/threads/actions/runs/47091854308"
       },
-      "最後の成功": "2026-12-02 20:02 JST",
+      "最後の成功": "2026-12-03 19:16 JST",
       "今日走ったか": true,
-      "24時間の実行": 26,
+      "24時間の実行": 19,
       "24時間の失敗": 0,
-      "判定": "成功"
+      "判定": "実行中"
     }
+  ],
+  "警告": [
+    "翌日ぶんの作成（threads-compose.yml）が今日失敗しています。理由：[\"compose: Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-python@v5. For more information see: https://"
   ]
 }
