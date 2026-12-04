@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# 外に見せない数字・記録を、非公開リポジトリ（既定 fukui-fukui/odekake-data）とやりとりする。
+# 外に見せない数字・記録を、非公開リポジトリ（既定 yu-fukui/odekake-data）とやりとりする。
 # 2026-10-13 代表「非公開リポジトリを作って管理して」。置くものは scripts/非公開の置き場.txt。
 #
 #   ./scripts/非公開.sh pull                    … 非公開の置き場から作業中のフォルダに写す（追記するファイルを消さないため、ジョブの最初に）
@@ -11,7 +11,7 @@
 # （呼んだ側は今まで通り公開リポジトリにコミットする。引っ越しの前と同じ動き）。
 set -euo pipefail
 
-DATA_REPO="${DATA_REPO:-fukui-fukui/odekake-data}"
+DATA_REPO="${DATA_REPO:-yu-fukui/odekake-data}"
 LIST="$(dirname "$0")/非公開の置き場.txt"
 CLONE="${RUNNER_TEMP:-/tmp}/odekake-data"
 

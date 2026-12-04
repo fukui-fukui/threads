@@ -190,7 +190,7 @@ def そのほかのページ(相対: str, 文: str, 地: dict, 新リポジト�
     if 相対 == "docs/odekake/index.html":
         return 共通(文, 地)
     if 相対 == "docs/yoyaku/app.js":
-        return 置く(文, 'return "fukui-fukui/threads";', f'return "{新リポジトリ}";', 1)
+        return 置く(文, 'return "yu-fukui/threads";', f'return "{新リポジトリ}";', 1)
     if 相対 == "docs/yoyaku/index.html":
         return 文.replace("例: 雨の降る福井の街並み", f"例: 雨の降る{地['県名']}の街並み")
     return 文
@@ -221,7 +221,7 @@ def 申し送り(地: dict) -> str:
     return (
         "# Claude への申し送り\n\n"
         f"このリポジトリは「{地['サイト名']}」（{地['県']}版のおでかけサイトと Threads @{地['アカウント']}）。\n"
-        "福井版 fukui-fukui/threads の scripts/地域の写し.py で作った写しで、プログラムは福井版と同じ。\n"
+        "福井版 yu-fukui/threads の scripts/地域の写し.py で作った写しで、プログラムは福井版と同じ。\n"
         "県ごとに違うところは region.json・neta/巡回先.json・neta/設定.json だけに書く。\n"
         "プログラムを直すときは、福井版で直してから写し直す（ここだけで直すと、次に写したときに消える）。\n\n"
         "ふくふくプロジェクトの引き継ぎと、セッション間の連絡は、代表の Google ドライブ「AI会社」フォルダにまとめている。\n"
@@ -235,7 +235,7 @@ def 申し送り(地: dict) -> str:
 
 def 写す(地のフォルダ: Path, 出力: Path) -> list[str]:
     地 = json.loads((地のフォルダ / "region.json").read_text(encoding="utf-8"))
-    新リポジトリ = 地.get("リポジトリ", "fukui-fukui/odekake-" + 地のフォルダ.name)
+    新リポジトリ = 地.get("リポジトリ", "yu-fukui/odekake-" + 地のフォルダ.name)
     出力.mkdir(parents=True, exist_ok=True)
     書いた = []
     # git に入っているファイルだけを写す（手元だけの設定や作業中のファイルを持ち出さない）

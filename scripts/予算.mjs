@@ -12,7 +12,7 @@
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
 
 const 設定 = JSON.parse(readFileSync('予算.json', 'utf8'));
-const REPO = process.env.GITHUB_REPOSITORY || 'fukui-fukui/threads';
+const REPO = process.env.GITHUB_REPOSITORY || 'yu-fukui/threads';
 const TOKEN = process.env.GITHUB_TOKEN || '';
 const 今 = new Date(Date.now() + 9 * 3600 * 1000);
 const 月 = process.env.MONTH || 今.toISOString().slice(0, 7);
